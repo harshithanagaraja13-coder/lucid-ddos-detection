@@ -18,11 +18,14 @@ frontend/dist/
 # Large data and captures
 *.pcap
 *.pcapng
-*.hdf5
-*.h5
 *.csv
 sample-dataset/
-output/
+
+# Output folder: skip everything except the trained models
+output/*
+!output/*.h5
+!output/*.pkl
+output/*broken*
 
 # OS / editor
 .DS_Store
